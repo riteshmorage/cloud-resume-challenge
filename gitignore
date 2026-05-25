@@ -1,0 +1,29 @@
+# ===================================
+# GITIGNORE - Cloud Resume Challenge
+# Files that should NOT be pushed to GitHub
+# ===================================
+
+# --- Sensitive / Private Files ---
+config.js                  # Contains API Gateway URL (private to your deployment)
+distribution-config.json   # Contains S3 bucket name & CloudFront config
+response.json              # Lambda test response output
+reset.json                 # DynamoDB reset file
+
+# --- Lambda Package ---
+lambda/visitor_counter.zip # Compiled ZIP file (rebuild from .py source)
+*.zip
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Python ---
+__pycache__/
+*.pyc

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ritesh Morage | Cloud Engineer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">&lt;RM /&gt;</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-cloud"></i> AWS Cloud Engineer
+            </div>
+            <h1 class="hero-title">
+                Hi, I'm <span class="gradient-text">Ritesh Morage</span>
+            </h1>
+            <p class="hero-subtitle">
+                Building serverless solutions on AWS &mdash; from VPC architectures to automated cloud infrastructure.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> View My Projects
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class="fas fa-envelope"></i> Get In Touch
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" id="visitor-count">...</span>
+                    <span class="stat-label">Visitors</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">7+</span>
+                    <span class="stat-label">AWS Services</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag"><i class="fas fa-user"></i> About Me</span>
+                <h2 class="section-title">Who I Am</h2>
+            </div>
+            <div class="about-grid reveal-stagger">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Enthusiast</h3>
+                    <p>Passionate about cloud computing and AWS services. I believe in learning by doing, building real-world projects that demonstrate practical cloud architecture skills and serverless design patterns.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Infrastructure Builder</h3>
+                    <p>From designing multi-AZ VPC architectures to implementing automated EC2 management with Auto Scaling and CloudWatch monitoring, I build infrastructure that is resilient, scalable, and secure.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Hands-On Learner</h3>
+                    <p>Every project in my portfolio is built from scratch using the AWS CLI and CloudFormation. I document my journey and push everything to GitHub because I believe in transparency and continuous learning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag"><i class="fas fa-diagram-project"></i> Projects</span>
+                <h2 class="section-title">What I've Built</h2>
+            </div>
+            <div class="projects-grid reveal-stagger">
+                <!-- Project 1 -->
+                <div class="project-card featured">
+                    <div class="project-ribbon">Featured</div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://d2oajiwtr1uikv.cloudfront.net/" target="_blank" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Cloud Resume Challenge</h3>
+                    <p class="project-desc">A serverless portfolio website with a real-time visitor counter. Hosted on S3, delivered globally via CloudFront CDN, with backend powered by Lambda, API Gateway, and DynamoDB.</p>
+                    <div class="project-arch">
+                        <span class="arch-label">Architecture:</span>
+                        <span class="arch-flow">S3 &rarr; CloudFront &rarr; API Gateway &rarr; Lambda &rarr; DynamoDB</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag"><i class="fab fa-aws"></i> S3</span>
+                        <span class="tech-tag"><i class="fab fa-aws"></i> CloudFront</span>
+                        <span class="tech-tag"><i class="fab fa-aws"></i> Lambda</span>
+                        <span class="tech-tag"><i class="fab fa-aws"></i> API Gateway</span>
+                        <span class="tech-tag"><i class="fab fa-aws"></i> DynamoDB</span>
+                        <span class="tech-tag"><i class="fab fa-aws"></i> CloudWatch</span>
+                        <span class="tech-tag"><i class="fab fa-aws"></i> SNS</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Multi-AZ VPC with Bastion Host</h3>
+                    <p class="project-desc">A highly available VPC architecture spanning multiple availability zones with public and private subnets, NAT Gateway for outbound internet access, and a bastion host for secure SSH access to private instances.</p>
+                    <div class="project-arch">
+                        <span class="arch-label">Architecture:</span>
+                        <span class="arch-flow">IGW &rarr; ALB &rarr; Bastion &rarr; NAT &rarr; Private Subnets</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag"><i class="fab fa-aws"></i> VPC</span>
+                        <span class="tech-tag"><i class="fab fa-aws"></i> EC2</span>
+                        <span class="tech-tag"><i class="fab fa-aws"></i> NAT Gateway</span>
+                        <span class="tech-tag"><i class="fab fa-aws"></i> ALB</span>
+                        <span class="tech-tag"><i class="fab fa-aws"></i> NACLs</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Automated EC2 & CloudWatch Monitoring</h3>
+                    <p class="project-desc">Automated EC2 instance management using Auto Scaling Groups with CloudWatch alarms for CPU/memory thresholds, SNS email notifications for alerts, and Lambda functions for self-healing infrastructure.</p>
+                    <div class="project-arch">
+                        <span class="arch-label">Architecture:</span>
+                        <span class="arch-flow">ASG &rarr; CloudWatch &rarr; SNS &rarr; Lambda &rarr; Self-Heal</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag"><i class="fab fa-aws"></i> Auto Scaling</span>
+                        <span class="tech-tag"><i class="fab fa-aws"></i> CloudWatch</span>
+                        <span class="tech-tag"><i class="fab fa-aws"></i> SNS</span>
+                        <span class="tech-tag"><i class="fab fa-aws"></i> Lambda</span>
+                        <span class="tech-tag"><i class="fab fa-aws"></i> KMS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag"><i class="fas fa-tools"></i> Skills</span>
+                <h2 class="section-title">My Tech Stack</h2>
+            </div>
+            <div class="skills-grid reveal">
+                <div class="skill-category">
+                    <h3><i class="fab fa-aws"></i> AWS Services</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">S3 & CloudFront</span>
+                            <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Lambda & API Gateway</span>
+                            <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">DynamoDB</span>
+                            <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">VPC & EC2</span>
+                            <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CloudWatch & SNS</span>
+                            <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">IAM & KMS</span>
+                            <div class="skill-bar"><div class="skill-fill" data-width="75%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-laptop-code"></i> Tools & Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Bash Scripting</span>
+                            <div class="skill-bar"><div class="skill-fill" data-width="75%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">AWS CLI</span>
+                            <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CloudFormation</span>
+                            <div class="skill-bar"><div class="skill-fill" data-width="75%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Git & GitHub</span>
+                            <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Linux</span>
+                            <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag"><i class="fas fa-paper-plane"></i> Contact</span>
+                <h2 class="section-title">Let's Connect</h2>
+            </div>
+            <div class="contact-content reveal">
+                <p class="contact-text">I'm always open to discussing cloud projects, AWS opportunities, or just connecting with fellow tech enthusiasts. Feel free to reach out!</p>
+                <div class="contact-links">
+                    <a href="https://github.com/riteshmorage" target="_blank" class="contact-card">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://linkedin.com/in/ritesh-morage-402578236" target="_blank" class="contact-card">
+                        <i class="fab fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="mailto:riteishmorage@gmail.com" class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <p>Built with <i class="fas fa-cloud" style="color: #f97316;"></i> on AWS &mdash; &copy; 2025 Ritesh Morage</p>
+            <p class="footer-note">This site is serverless: S3 + CloudFront + Lambda + API Gateway + DynamoDB</p>
+        </div>
+    </footer>
+
+    <!-- Config loads first, then main script -->
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
